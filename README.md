@@ -1,5 +1,7 @@
 # romeralvarez.me
 
+![romeralvarez.me intro](.github/intro.gif)
+
 Personal site of Romer Alvarez, Software Engineer. Built with [Astro](https://astro.build) and deployed to GitHub Pages.
 
 ## Structure
