@@ -1,7 +1,7 @@
 ---
 import Base from "./Base.astro";
 import { locales, t } from "../i18n";
-import { blogIndexUrl, formatDate, getTranslations, postLocale, postUrl, type Post } from "../lib/blog";
+import { blogIndexUrl, formatDate, getTranslations, ogImageUrl, postLocale, postUrl, type Post } from "../lib/blog";
 import { SITE } from "../site";
 
 interface Props {
@@ -14,7 +14,9 @@ const translations = await getTranslations(post);
 const alternates = Object.fromEntries(Object.entries(translations).map(([l, p]) => [l, postUrl(p!)]));
 // Languages this post isn't translated into switch to that language's blog index.
 const fallbacks = Object.fromEntries(locales.map((l) => [l, blogIndexUrl(l)]));
-const { title, description, pubDate, updatedDate, tags, image } = post.data;
+const { title, description, pubDate, updatedDate, tags } = post.data;
+// Every post shares its own card with its title on it, generated at build time.
+const image = ogImageUrl(post);
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -25,7 +27,7 @@ const jsonLd = {
   dateModified: (updatedDate ?? pubDate).toISOString(),
   inLanguage: locale,
   url: new URL(postUrl(post), SITE.url).href,
-  image: image ? new URL(image, SITE.url).href : undefined,
+  image: new URL(image, SITE.url).href,
   author: { "@type": "Person", name: SITE.name, url: SITE.url },
 };
 ---
