@@ -1,11 +1,10 @@
 ---
-title: "Eccezioni checked e unchecked."
-description: "Impara a padroneggiare le eccezioni checked e unchecked in Java: le differenze chiave tra le due, quando e come usarle e le buone pratiche per gestire bene gli errori. Rendi più robusto il tuo codice Java con un approccio solido alla gestione delle eccezioni."
+title: "Java: eccezioni checked e unchecked"
+description: "Eccezioni checked e unchecked in Java: le differenze chiave, quando usare ciascuna e le buone pratiche di gestione degli errori per un codice Java più robusto."
 pubDate: 2023-04-27T12:21:00Z
 tags: ["java", "gestione delle eccezioni"]
 ---
 
-# Eccezioni checked e unchecked  
 Come abbiamo visto nell'[articolo precedente](/it/blog/manejo-de-excepciones/) sulla gestione delle eccezioni, le eccezioni sono eventi anomali che si verificano durante l'esecuzione di un programma e possono alterarne il flusso normale. Java fornisce un meccanismo di gestione delle eccezioni per catturare e gestire queste situazioni.  
 
 All'interno di questo meccanismo, Java ci offre due tipi di eccezioni: alcune vengono rilevate in fase di compilazione e altre in fase di esecuzione, e tutte partono dalla classe `Exception`.

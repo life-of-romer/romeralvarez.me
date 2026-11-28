@@ -1,11 +1,9 @@
 ---
 title: "Welcome to the blog"
-description: "A welcome to my blog, where I'll write about the things I work on, plus a short introduction to who I am."
+description: "Welcome to my blog on Java, Kubernetes and cloud platforms: who I am, what I work on and the kind of articles about software and infrastructure I'll write here."
 pubDate: 2023-03-09
 tags: ["romer"]
 ---
-
-# Welcome
 
 This post is a welcome to my blog, where I'll work on and write about my own things from now on. I'll also give a short introduction to who I am.  
 I'm Romer, a full-stack developer with a degree in Systems Administration from [IES Puerto de la Cruz](https://iespuertodelacruz.es/), in the Canary Islands (Tenerife, Spain). I love working on the premise of writing sustainable code and following the DevOps philosophy.

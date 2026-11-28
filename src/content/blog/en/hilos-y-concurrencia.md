@@ -1,11 +1,9 @@
 ---
-title: "Threads: an introduction to threads and concurrency in Java"
-description: "Concurrency and multithreaded programming are powerful techniques for improving the performance and responsiveness of applications, but they also bring their own challenges. Here are some good practices and things to keep in mind when using threads and concurrency in your Java projects."
+title: "Java threads and concurrency: an intro"
+description: "Java threads and concurrency: how multithreading improves performance and responsiveness, the problems it brings and good practices for your Java projects."
 pubDate: 2023-04-30T14:00:00Z
 tags: ["java", "threads and concurrency", "OOP"]
 ---
-# Threads and concurrency
-
 **Threads** are objects that let us do more than one task at the same time.
 
 ### Features of threads

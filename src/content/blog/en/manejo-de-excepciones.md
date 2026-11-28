@@ -1,10 +1,11 @@
 ---
-title: "Exception handling in Java: an introduction."
-description: "An introduction to exception handling in Java: the advantages and features of exceptions, how to use try-catch-finally blocks, keeping error handling apart from the rest of the logic, and running smoothly even when the unexpected happens."
+title: "Java exception handling: an introduction"
+description: "Java exception handling from scratch: what exceptions give you, how try-catch-finally works and how to keep error handling apart from the rest of your logic."
 pubDate: 2023-04-25T20:36:00Z
 tags: ["java", "exception handling"]
 ---
-# Exceptions
+## Exceptions
+
 When we write programs, it's normal for them to have errors. Sometimes unexpected things happen while the program is running, and they can interrupt its normal flow. That is what we call an exception.
 
 In Java, exceptions are how we handle these errors. Exceptions are special objects that make error handling simple and decoupled.

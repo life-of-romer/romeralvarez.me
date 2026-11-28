@@ -1,11 +1,9 @@
 ---
-title: "Despliegue de aplicaciones básicas en Azure Kuberentes Service (AKS)"
-description: "Aprende a desplegar aplicaciones de manera eficiente en Azure Kubernetes Service (AKS). Esta guía paso a paso te llevará desde la creación de un Azure Container Registry hasta la implementación de imágenes de contenedores en AKS, ilustrado con ejemplos prácticos y diagramas explicativos."
+title: "Azure AKS: desplegar aplicaciones básicas"
+description: "Azure Kubernetes Service (AKS) paso a paso: crea un Azure Container Registry, sube tus imágenes y despliégalas en AKS, con ejemplos prácticos y diagramas."
 pubDate: 2023-11-30T21:19:00Z
 tags: ["Azure", "Cloud", "Kubernetes", "DevOps"]
 ---
-
-# Despliegue de Aplicaciones en Azure Kubernetes Service (AKS): Introducción básica.  
 
 ## Introducción
 

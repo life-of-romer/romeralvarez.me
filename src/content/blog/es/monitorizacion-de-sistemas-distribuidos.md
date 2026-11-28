@@ -1,12 +1,10 @@
 ---
 title: "Monitorización de sistemas distribuidos"
-description: "Descubre estrategias de los expertos SRE de Google para la monitorización eficiente de sistemas distribuidos, abarcando desde la importancia del monitoreo de caja blanca y negra hasta las cuatro señales doradas de la infraestructura en la nube."
+description: "Monitorización de sistemas distribuidos con las prácticas SRE de Google: monitorización de caja blanca y caja negra y las cuatro señales doradas del cloud."
 pubDate: 2023-12-06T21:20:25Z
 tags: ["Cloud", "DevOps", "sistemas-distribuidos"]
 image: /assets/Azure/monitoring-distribuited-systems.png
 ---
-
-# Monitorización de sistemas distribuidos
 
 Hoy en día los **sistemas distribuidos son la norma**, no la excepción. La mayoría de las aplicaciones modernas se basan en **microservicios**, que se ejecutan en **contenedores**, que se ejecutan en **clústeres de orquestación** de **contenedores**, que se ejecutan en **la nube**. La complejidad de estos sistemas distribuidos hace que sea difícil determinar dónde se encuentra el problema cuando algo sale mal.
 

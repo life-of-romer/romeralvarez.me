@@ -1,12 +1,10 @@
 ---
 title: "Monitoraggio dei sistemi distribuiti"
-description: "Le strategie degli esperti SRE di Google per monitorare bene i sistemi distribuiti, dall'importanza del monitoraggio white-box e black-box ai quattro segnali d'oro dell'infrastruttura cloud."
+description: "Monitoraggio dei sistemi distribuiti con le pratiche SRE di Google: monitoraggio white-box e black-box e i quattro segnali d'oro dell'infrastruttura cloud."
 pubDate: 2023-12-06T21:20:25Z
 tags: ["Cloud", "DevOps", "sistemi-distribuiti"]
 image: /assets/Azure/monitoring-distribuited-systems.png
 ---
-
-# Monitoraggio dei sistemi distribuiti
 
 Oggi **i sistemi distribuiti sono la norma**, non l'eccezione. La maggior parte delle applicazioni moderne si basa su **microservizi**, che girano in **container**, che girano su **cluster di orchestrazione** di **container**, che girano nel **cloud**. La complessità di questi sistemi distribuiti rende difficile capire dove sia il problema quando qualcosa va storto.
 

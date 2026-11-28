@@ -1,12 +1,10 @@
 ---
-title: "Conoscere Keycloak: rivedere, rifattorizzare e aggiornare l'implementazione."
-description: "Revisione e refactoring di Keycloak: aggiorniamo la nostra implementazione in Spring Boot per seguire (o provare a seguire) le buone pratiche di programmazione."
+title: "Keycloak e Spring Boot: refactoring"
+description: "Keycloak con Spring Boot, rivisto: rivediamo, rifattorizziamo e aggiorniamo la nostra implementazione per seguire (o provarci) le buone pratiche di codice."
 pubDate: 2023-08-14T17:42:00Z
 tags: ["Java", "Keycloak", "OOP"]
 image: /assets/keycloak/keycloak-logo.png
 ---
-
-# Conoscere Keycloak: rivedere, rifattorizzare e aggiornare l'implementazione.
 
 Ciao di nuovo! Se ricordate, nel mio [articolo precedente](/it/blog/conociendo-keycloak/) ci siamo buttati a capofitto su Keycloak con Spring Boot. Sì, lo so, l'implementazione è stata un po' frettolosa e, lo ammetto, ho saltato i test unitari. 😅 Ma a chi non è mai capitato, giusto?
 

@@ -1,11 +1,9 @@
 ---
-title: "Presentación del blog"
-description: "Esta entrada trata de una bienvenida a mi blog donde trabajaré y escribiré acerca de mis cosas en el futuro. Y daré una breve introducción de quien soy."
+title: "Bienvenida al blog"
+description: "Bienvenida a mi blog sobre Java, Kubernetes y plataformas cloud: quién soy, en qué trabajo y qué artículos de software e infraestructura vas a encontrar aquí."
 pubDate: 2023-03-09
 tags: ["romer"]
 ---
-
-# Bienvenida
 
 Esta entrada trata de una bienvenida a mi blog donde trabajaré y escribiré acerca de mis cosas en el futuro. Y daré una breve introducción de quien soy.  
 Soy Romer, un desarrollador Fullstack y titulado de en Administración de sistemas en el [IES Puerto de la cruz](https://iespuertodelacruz.es/) localizado en las Islas Canarias (Tenerife, España). Me encanta trabajar con la premisa de implementar código sostenible y trabajar bajo la filosofía DevOps.

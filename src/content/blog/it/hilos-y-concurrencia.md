@@ -1,11 +1,9 @@
 ---
-title: "Thread: introduzione a thread e concorrenza in Java"
-description: "La concorrenza e la programmazione multithread sono tecniche potenti per migliorare le prestazioni e la reattività delle applicazioni, ma portano anche sfide particolari. Ecco alcune buone pratiche e considerazioni da tenere presenti quando usi thread e concorrenza nei tuoi progetti Java."
+title: "Thread e concorrenza in Java: introduzione"
+description: "Thread e concorrenza in Java: come la programmazione multithread migliora le prestazioni, i problemi che porta e le buone pratiche per i tuoi progetti Java."
 pubDate: 2023-04-30T14:00:00Z
 tags: ["java", "thread e concorrenza", "OOP"]
 ---
-# Thread e concorrenza
-
 I **thread** sono oggetti che ci permettono di svolgere più di un compito alla volta.
 
 ### Caratteristiche dei thread

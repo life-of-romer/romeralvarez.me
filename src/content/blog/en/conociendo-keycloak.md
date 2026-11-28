@@ -1,12 +1,10 @@
 ---
-title: "Getting to know Keycloak: a secure, open source authentication and authorization system"
-description: "Goodbye to complex authentication systems. See how Keycloak saves time and effort and improves security in your development."
+title: "Keycloak: secure open source authentication"
+description: "Keycloak, the open source identity and access manager: how it handles authentication and authorization for you, saving time and improving security."
 pubDate: 2023-08-12T14:00:00Z
 tags: ["Java", "Keycloak"]
 image: /assets/keycloak/keycloak-logo.png
 ---
-
-# An introduction to Keycloak: a secure, open source authentication and authorization system
 
 Building **enterprise applications takes more than good programming practices**. **Security and user management have become core pillars**: sensitive data is exposed, money changes hands and personal data is stored. So **you need a robust, secure authentication and authorization system.**  
 

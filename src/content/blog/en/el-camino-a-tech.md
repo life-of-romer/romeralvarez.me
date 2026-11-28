@@ -1,11 +1,11 @@
 ---
 title: "The road to my first job in tech"
-description: "The road into tech can be painful and challenging, but it's something beautiful where every hour of study pays off. In this post I sum up how my path in this field began."
+description: "How I got my first job in tech: leaving an economics degree, teaching myself HTML and CSS, studying systems administration and why every hour of study paid off."
 pubDate: 2023-03-10T21:15:00Z
 tags: ["romer"]
 ---
 
-# How did it all start?
+## How did it all start?
 
 Maybe it all goes back to when I was in sixth form at [IES Viera y Clavijo](https://www3.gobiernodecanarias.org/medusa/edublog/iesvierayclavijo/), where I took the social sciences track, because in my head I was going to study business administration or economics at university. Economics was a subject I loved all through sixth form, and together with maths (I had a phase where I didn't lift a finger for maths, but that's a topic for another post) it was my favourite.
 

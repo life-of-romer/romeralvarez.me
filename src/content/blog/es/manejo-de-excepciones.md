@@ -1,10 +1,11 @@
 ---
-title: "Manejo de excepciones en Java - introducción."
-description: "Daremos una introducción al manejo de excepciones en Java, explora las ventajas y características de las excepciones, cómo utilizar bloques try-catch-finally, separar la lógica de manejo de errores, y garantizar una ejecución fluida incluso frente a imprevistos."
+title: "Manejo de excepciones en Java: introducción"
+description: "Manejo de excepciones en Java desde cero: qué aportan, cómo funciona try-catch-finally y cómo separar el control de errores del resto de la lógica."
 pubDate: 2023-04-25T20:36:00Z
 tags: ["java", "manejo de excepciones"]
 ---
-# Excepciones
+## Excepciones
+
 Cuando programamos, es normal que nuestras aplicaciones tengan errores. A veces, cosas inesperadas pasan mientras el programa está en ejecución, y esto puede interrumpir el flujo normal del programa. A esto se le conoce como excepción.
 
 En Java, se usan las excepciones para manejar estos errores. Las excepciones son objetos especiales que nos facilitan el manejo de errores de una forma sencilla y de manera desacoplada.

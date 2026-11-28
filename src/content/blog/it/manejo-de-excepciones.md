@@ -1,10 +1,11 @@
 ---
-title: "Gestione delle eccezioni in Java: introduzione."
-description: "Un'introduzione alla gestione delle eccezioni in Java: vantaggi e caratteristiche delle eccezioni, come usare i blocchi try-catch-finally, separare la gestione degli errori dal resto della logica e garantire un'esecuzione fluida anche davanti agli imprevisti."
+title: "Gestire le eccezioni in Java: introduzione"
+description: "Gestione delle eccezioni in Java da zero: cosa offrono, come funziona try-catch-finally e come separare la gestione degli errori dal resto della logica."
 pubDate: 2023-04-25T20:36:00Z
 tags: ["java", "gestione delle eccezioni"]
 ---
-# Eccezioni
+## Eccezioni
+
 Quando programmiamo, è normale che le nostre applicazioni abbiano errori. A volte succedono cose inattese mentre il programma è in esecuzione, e questo può interromperne il flusso normale. È quello che chiamiamo eccezione.
 
 In Java le eccezioni servono a gestire questi errori. Le eccezioni sono oggetti speciali che rendono la gestione degli errori semplice e disaccoppiata.

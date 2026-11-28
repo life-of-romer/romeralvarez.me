@@ -1,12 +1,10 @@
 ---
-title: "Monitoring distributed systems"
-description: "Strategies from Google's SRE experts for monitoring distributed systems well, from the value of white-box and black-box monitoring to the four golden signals of cloud infrastructure."
+title: "Monitoring distributed systems the SRE way"
+description: "Monitoring distributed systems with Google's SRE practices: white-box and black-box monitoring and the four golden signals of cloud infrastructure."
 pubDate: 2023-12-06T21:20:25Z
 tags: ["Cloud", "DevOps", "distributed-systems"]
 image: /assets/Azure/monitoring-distribuited-systems.png
 ---
-
-# Monitoring distributed systems
 
 Today **distributed systems are the norm**, not the exception. Most modern applications are built on **microservices**, running in **containers**, running on **container orchestration clusters**, running in **the cloud**. The complexity of these distributed systems makes it hard to tell where the problem is when something goes wrong.
 

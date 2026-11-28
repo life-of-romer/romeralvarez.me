@@ -1,12 +1,10 @@
 ---
-title: "Conociendo Keycloak - Un sistema de autenticación y autorización seguro Open Source"
-description: "Adiós a sistemas de autenticación complejos. Descubre cómo Keycloak ahorra tiempo, esfuerzo y mejora la seguridad en tu desarrollo."
+title: "Keycloak: autenticación segura y open source"
+description: "Keycloak, el gestor de identidad y acceso open source: cómo resuelve la autenticación y la autorización por ti, ahorra tiempo y mejora la seguridad."
 pubDate: 2023-08-12T14:00:00Z
 tags: ["Java", "Keycloak"]
 image: /assets/keycloak/keycloak-logo.png
 ---
-
-# Introducción a Keycloak - Un sistema de autenticación y autorización seguro Open Source
 
 El desarrollo de aplicaciones a nivel **empresarial es un proceso que requiere más que solo buenas prácticas de programación**. **La seguridad y la gestión de usuarios se han convertido en unos pilares fundamentales**, se exponen datos sensibles, se realizan transacciones monetarias y se almacenan datos personales. Por lo tanto, **es necesario contar con un sistema de autenticación y autorización robusto y seguro.**  
 

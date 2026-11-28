@@ -1,12 +1,10 @@
 ---
-title: "Comunicazione tra sistemi distribuiti. Kafka vs RabbitMQ."
-description: "Nelle architetture basate sugli eventi e nei sistemi distribuiti, scegliere il message broker giusto è fondamentale per una comunicazione efficiente e scalabile. Due dei contendenti più popolari sono Kafka e RabbitMQ. In questo articolo vediamo alcuni casi d'uso comuni per entrambi e ti aiutiamo a decidere quale usare."
+title: "Kafka vs RabbitMQ nei sistemi distribuiti"
+description: "Kafka vs RabbitMQ: come funziona ogni message broker, in quali casi d'uso si adatta meglio e come scegliere quello giusto per un sistema basato su eventi."
 pubDate: 2024-03-28T22:00:00Z
 tags: ["sistemi-distribuiti", "Kafka", "RabbitMQ"]
 image: /assets/comunicacion-entre-sistemas-distribuidos/kafka-vs-rabbitmq.png
 ---
-
-# Kafka vs RabbitMQ: scegliere il message broker giusto
 
 Quando parliamo di sistemi distribuiti, alta concorrenza, applicazioni che devono scalare a un volume elevato di richieste al secondo e operazioni asincrone, entrano in gioco le code di messaggi. Da lì esistono diverse tecnologie con i loro pro e contro, e le principali sono `Kafka` e `RabbitMQ`. In questo articolo esploriamo entrambe, con alcuni casi d'uso che ci aiuteranno a capire quando è "meglio" usare l'una o l'altra.
 
