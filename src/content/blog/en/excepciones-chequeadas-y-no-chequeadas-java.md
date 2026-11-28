@@ -1,11 +1,10 @@
 ---
-title: "Checked and unchecked exceptions."
-description: "Learn to master checked and unchecked exceptions in Java: the key differences between them, when and how to use each one, and good practices for handling errors well. Make your Java code more robust with a solid approach to exception handling."
+title: "Java checked and unchecked exceptions"
+description: "Java checked vs unchecked exceptions: the key differences, when to use each one and good practices for error handling that make your Java code more robust."
 pubDate: 2023-04-27T12:21:00Z
 tags: ["java", "exception handling"]
 ---
 
-# Checked and unchecked exceptions  
 As we saw in the [previous post](/blog/manejo-de-excepciones/) on exception handling, exceptions are abnormal events that happen while a program runs and can change its normal flow. Java provides an exception-handling mechanism to catch and handle these situations.  
 
 Within that mechanism, Java offers two kinds of exceptions: some are caught at compile time and others at runtime, and all of them start from the `Exception` class.

@@ -1,11 +1,9 @@
 ---
-title: "Threads introducción a hilos y concurrencia en Java"
-description: "La concurrencia y la programación multihilo son técnicas poderosas para mejorar el rendimiento y la capacidad de respuesta de las aplicaciones. Sin embargo, su uso también puede generar desafíos únicos. Aquí te presentamos algunas buenas prácticas y consideraciones a tener en cuenta al utilizar hilos y concurrencia en tus proyectos Java."
+title: "Hilos y concurrencia en Java: introducción"
+description: "Hilos y concurrencia en Java: cómo la programación multihilo mejora el rendimiento, los problemas que trae y buenas prácticas para tus proyectos Java."
 pubDate: 2023-04-30T14:00:00Z
 tags: ["java", "hilos y concurrencia", "POO"]
 ---
-# Threads: Hilos y concurrencia
-
 Los **hilos** son objetos que nos dan la capacidad de hacer más de una tarea al mismo tiempo.
 
 ### Características de los hilos

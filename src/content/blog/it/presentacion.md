@@ -1,11 +1,9 @@
 ---
 title: "Benvenuti nel blog"
-description: "Un benvenuto al mio blog, dove scriverò delle cose su cui lavoro, con una breve presentazione di chi sono."
+description: "Benvenuti nel mio blog su Java, Kubernetes e piattaforme cloud: chi sono, su cosa lavoro e quali articoli di software e infrastruttura troverai qui."
 pubDate: 2023-03-09
 tags: ["romer"]
 ---
-
-# Benvenuti
 
 Questo articolo è il benvenuto al mio blog, dove d'ora in poi lavorerò e scriverò delle mie cose. Ne approfitto per presentarmi brevemente.  
 Sono Romer, sviluppatore full-stack diplomato in Amministrazione di sistemi all'[IES Puerto de la Cruz](https://iespuertodelacruz.es/), alle Isole Canarie (Tenerife, Spagna). Mi piace lavorare partendo dall'idea di scrivere codice sostenibile e seguendo la filosofia DevOps.

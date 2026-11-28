@@ -1,11 +1,10 @@
 ---
-title: "Excepciones chequeadas y no chequeadas."
-description: "Aprende a dominar las excepciones chequeadas y no chequeadas en Java en este artículo detallado. Descubre las diferencias clave entre ambas, cuándo y cómo usarlas, y las mejores prácticas para un manejo de errores eficiente. Optimiza tu código Java y mejora la robustez de tus aplicaciones con un enfoque sólido en el manejo de excepciones chequeadas y no chequeadas."
+title: "Java: excepciones chequeadas y no chequeadas"
+description: "Excepciones chequeadas y no chequeadas en Java: diferencias clave, cuándo usar cada una y buenas prácticas de manejo de errores para un código más robusto."
 pubDate: 2023-04-27T12:21:00Z
 tags: ["java", "manejo de excepciones"]
 ---
 
-# Excepciones chequeadas y no chequeadas  
 Como hablamos en el [anterior post](/es/blog/manejo-de-excepciones/) acerca del manejo de excepciones las excepciones son eventos anormales que ocurren durante la ejecución de un programa y pueden alterar su flujo normal. Java proporciona un mecanismo de manejo de excepciones para capturar y manejar estas situaciones.  
 
 Y dentro de estos mecanismos, Java nos ofrece dos tipo de excepciones, unas son capturadas en tiempo de compilación y otras son capturadas en tiempo de ejecución donde todo parte de la clase `Exception`.

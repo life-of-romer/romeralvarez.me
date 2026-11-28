@@ -1,11 +1,9 @@
 ---
-title: "Deploy di applicazioni di base su Azure Kubernetes Service (AKS)"
-description: "Impara a fare il deploy di applicazioni in modo efficiente su Azure Kubernetes Service (AKS). Questa guida passo passo ti porta dalla creazione di un Azure Container Registry al deploy di immagini container su AKS, con esempi pratici e diagrammi."
+title: "Azure AKS: deploy di applicazioni di base"
+description: "Azure Kubernetes Service (AKS) passo passo: crea un Azure Container Registry, carica le tue immagini e fanne il deploy su AKS, con esempi pratici e diagrammi."
 pubDate: 2023-11-30T21:19:00Z
 tags: ["Azure", "Cloud", "Kubernetes", "DevOps"]
 ---
-
-# Deploy di applicazioni su Azure Kubernetes Service (AKS): introduzione di base.  
 
 ## Introduzione
 

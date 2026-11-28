@@ -1,11 +1,11 @@
 ---
-title: "La strada verso il mio primo lavoro nel settore tech"
-description: "La strada verso il settore tech può essere dolorosa e impegnativa, ma è qualcosa di molto bello, dove ogni ora di studio vale la pena. In questo articolo racconto come è iniziato il mio percorso in questo settore."
+title: "La strada verso il mio primo lavoro tech"
+description: "Come ho trovato il mio primo lavoro tech: lasciare economia, imparare HTML e CSS da solo, studiare sistemi e perché ogni ora di studio è valsa la pena."
 pubDate: 2023-03-10T21:15:00Z
 tags: ["romer"]
 ---
 
-# Come è iniziato tutto?
+## Come è iniziato tutto?
 
 Forse tutto risale a quando frequentavo il liceo all'[IES Viera y Clavijo](https://www3.gobiernodecanarias.org/medusa/edublog/iesvierayclavijo/), dove seguivo l'indirizzo di scienze sociali, perché nella mia testa c'era l'idea di studiare economia aziendale o economia all'università. Economia era una materia che ho amato per tutto il liceo e, insieme alla matematica (ho avuto il mio periodo in cui con la matematica non muovevo un dito, ma è un tema per un altro articolo), era la mia preferita.
 

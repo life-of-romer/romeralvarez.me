@@ -1,11 +1,11 @@
 ---
-title: "El camino a mi primer empleo en el sector Tech"
-description: "El camino al sector Tech puede ser doloroso, puede ser desafiante pero es algo muy bonito, donde cada hora de estudio vale la pena. En esta entrada haré un resumen de como empezó mi trayectoria en este sector."
+title: "El camino a mi primer empleo en tech"
+description: "Cómo conseguí mi primer empleo en tech: dejé economía, aprendí HTML y CSS por mi cuenta, estudié sistemas y por qué cada hora de estudio valió la pena."
 pubDate: 2023-03-10T21:15:00Z
 tags: ["romer"]
 ---
 
-# ¿Como empezó todo?
+## ¿Cómo empezó todo?
 
 Quizas todo se remonta a cuando estudiaba bachillerato en el [IES Viera y Clavijo](https://www3.gobiernodecanarias.org/medusa/edublog/iesvierayclavijo/) donde estudiaba una modalidad de ciencias sociales debido a que en mi cabeza estaba el estudiar una carrera de administración y dirección de empresas o economía. Esta última era una asignatura que durante todo el bachillerato me encantaba, junto a las matemáticas (Que tuve mi época en la que no daba un palo al agua con las mates pero es tema para otra entrada.) eran mis asignaturas favoritas.
 

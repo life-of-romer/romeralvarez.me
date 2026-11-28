@@ -34,3 +34,6 @@ export async function getPostsFor(locale: Locale) {
 
 export const formatDate = (date: Date, locale: Locale) =>
   date.toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+
+/** The post's share card, drawn at build time by src/pages/og/blog/[locale]/[slug].png.ts. */
+export const ogImageUrl = (post: Post) => `/og/blog/${postLocale(post)}/${postSlug(post)}.png`;
